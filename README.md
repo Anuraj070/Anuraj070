@@ -30,7 +30,7 @@ Computer science undergraduate (AI/ML) at NST × S-VYASA in Bengaluru. I build m
         <img src="./assets/shots/fusion-wrist.png" alt="Close-up of Autodesk Fusion 360 parametric curved wrist cradle, concave TPU pads, and helical torsion springs" width="100%">
       </a>
       <br>
-      <strong><a href="https://github.com/Anuraj070/Overgeared/tree/main/cad">Parametric CAD &amp; B-Rep Exports</a></strong> · <a href="https://github.com/Anuraj070/bowling-lab/tree/main/cad">V9 CAD</a><br>
+      <strong><a href="https://github.com/Anuraj070/Overgeared/tree/main/cad">Fusion 360 CAD</a></strong> · <a href="https://github.com/Anuraj070/Overgeared/tree/main/cad">V26</a> · <a href="https://github.com/Anuraj070/bowling-lab/tree/main/cad">V9</a><br>
       Curved wrist cradle, concave TPU pads, and twin torsion springs modeled natively in Autodesk Fusion 360 and exported to STEP / GLB with verified mass-property parity.
     </td>
   </tr>
